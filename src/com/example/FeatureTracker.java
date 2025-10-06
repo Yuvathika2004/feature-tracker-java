@@ -11,7 +11,7 @@ public class FeatureTracker {
     public static void listFeatures() {
         try (BufferedReader reader = new BufferedReader(new FileReader("features.txt"))) {
             String line;
-            System.out.println("Feature List:");
+            System.out.println("The Feature List:");
             while ((line = reader.readLine()) != null) {
                 System.out.println("- " + line);
             }
